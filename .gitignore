@@ -1,0 +1,17 @@
+.env
+.venv/
+__pycache__/
+mlflow_data/
+mlflow.db
+notebooks/
+.pytest_cache/
+.vscode/
+mlruns/
+mlartifacts/
+
+
+# Logs
+logs/
+*.log
+
+GITHUB_SETUP.md
